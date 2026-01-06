@@ -10,5 +10,7 @@ Folder Information
 .\ Statistics: contains the statistics that come from the model training
 .\logs: contains training logs
 .\cancer_detect2.ipynb : the jupyter notebook file the model that detects the presence of absence of pancreatic cancer was on
+.\ the remainder of the files are on google drive due to file sizes
 
+https://drive.google.com/drive/folders/1Bai5Q66fmpVSz6YX926WFrO4fzau3Frg?usp=sharing
 note that the training was initially done on regular python code, however, we switched to jupyter notebook.
